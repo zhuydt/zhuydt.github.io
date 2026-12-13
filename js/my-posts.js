@@ -1,5 +1,19 @@
 const myPosts = [
     {
+        "title": "zPet - Raise Your Pet",
+        "thumb": "images/zpet.png",
+        "desc": "Cute pets that roam your screen. Care, level up and spin for new ones!",
+        "link": "https://play.google.com/store/apps/details?id=com.huydt.zpet",
+        "author": "huydt",
+        "date": "2026-12-15",
+        "tags": [
+            "Game", "Farm"
+        ],
+        "category": "Game",
+        "badge": "★4.8",
+        "views": 113,
+        "extra": "<div class='extra-info'>Editor's Choice</div>"
+    },{
         "title": "Adbro - Adb Shell WithOut PC",
         "thumb": "images/adbro.png",
         "desc": "Làm chủ điện thoại Android — không cần máy tính, không cần root. Adb System dùng Gỡ lỗi không dây (ADB qua Wi-Fi) ngay trên máy để gỡ bloatware, quản lý ứng dụng chạy nền và chỉnh các cài đặt hệ thống ẩn.",
